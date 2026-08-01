@@ -30,6 +30,4 @@ A Python-based dashboard for analyzing stock market data using **yfinance**, **P
 ## 👨‍💻 Author
 Hariprasad Prabhu
 
-**Your Name**
 
-GitHub: https://github.com/your-username
